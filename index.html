@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CremeLayers - Custom Cakes, Cupcakes &amp; Treats in Dublin</title>
+    <meta
+      name="description"
+      content="CremeLayers - Custom cakes, cupcakes, and sweet treats in Dublin. Order for weddings, birthdays, and all occasions. Handcrafted with love and delivered to your door."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      .announcement_post {
+        text-align: left;
+        display: inline-block;
+      }
+      .announcement-content {
+        display: flex;
+        margin: 7px 16px 10px 30px;
+        vertical-align: top;
+      }
+
+      .announcement_title:after {
+        border-bottom: 8px solid transparent;
+        border-left: 8px solid #e74c3c;
+        border-top: 8px solid transparent;
+        content: " ";
+        height: 0;
+        margin-top: -8px;
+        position: absolute;
+        right: -7px;
+        top: 50%;
+        width: 0;
+      }
+
+      .order {
+        width: 70px;
+        height: 70px;
+        margin-right: 10px;
+        vertical-align: middle;
+      }
+      .header {
+        position: fixed;
+        top: 0;
+         background-color: #fff;
+        z-index: 1000;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        padding: 10px 0;
+        width: 100%;
+      }
+      .header-main {
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        padding: 0 6vh;
+        min-height: 30px;
+      }
+      .site-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: #664c13; 
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.cta-btn {
+  background: #624437;
+  color: #fff;
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: 28px;
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 1.09rem;
+  transition: background 0.2s;
+}
+
+.cta-btn:hover {
+  background: #b48846;
+}
+      .logo {
+        height: 150px;
+        margin-right: 10px;
+        width: 150px;
+        object-fit: contain;
+      }
+
+      .nav a {
+        margin: 0 10px;
+        text-decoration: none;
+        color: #333;
+        font-size: 500;
+      }
+      /* .nav a:hover {
+        color: #e74c3c;
+        transition: color 0.3s ease;
+      } */
+      .nav a.active {
+        color: #664c13;
+        font-weight: bold;
+      }
+      .orderbtn{
+   padding: 0.8rem 2rem;
+    color: white;
+  /* border: none; */
+   color: #fff;
+  border-radius: 28px;
+  font-weight: 500;
+  text-decoration: none;
+ 
+  font-size: 1.03rem;
+  background-color: #F7CDCF;
+ 
+}
+      /* Hero Section Adjustments */
+      .hero {
+        position: relative;
+        height: clamp(420px, 90vh, 600px);
+        background: linear-gradient(rgba(0, 0, 0, 0.4), url("hero.png"))
+          center/cover no-repeat;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: white;
+      }
+
+      .hero-content {
+        max-width: 800px;
+        padding: 2rem;
+        z-index: 2;
+      }
+
+      .hero-content h1 {
+        font-size: clamp(2rem, 5vw, 3.5rem);
+        margin-bottom: 1rem;
+      }
+
+      .hero-content p {
+        font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+        margin-bottom: 2rem;
+      }
+
+    
+      .hero-img {
+        display: none;
+      }
+
+      .signup {
+        margin-left: 8px;
+        font-size: 1.5rem;
+        color: #333;
+        text-decoration: none;
+      }
+      .signup:hover {
+        color: #e74c3c;
+        transition: color 0.3s ease;
+      }
+      .signup i {
+        font-size: 1.5rem;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="announcement-post">
+      <div class="announcement-content">
+        <img src="order.png" class="order" alt="" />
+        <h3>
+          Taking orders 2 weeks in advance. Last minute orders are only accepted
+          if we have availability.
+        </h3>
+      </div>
+    </div>
+
+    <!-- <marquee behavior="" direction="">
+    <h4>TAKING ORDERS 2 WEEKS IN ADVANCE - Last minute orders is only</h4>
+  </marquee> -->
+    <header class="header">
+      <div class="header-main">
+        <a href="index.html" class="logo-link">
+          <img
+            class="logo"
+            style="margin-right: 8px"
+            src="cremeLayerslogo.png"
+            alt="CremeLayers Logo"
+          />
+          <span class="site-title">CremeLayers</span>
+        </a>
+        <nav class="nav">
+          <a href="index.html" class="active">Home</a>
+          <a href="cakes.php">Cakes</a>
+          <a href="cupcakes.php">Cupcakes</a>
+          <a href="gallery.php">Gallery</a>
+          <a href="contact.php">Contact</a>
+          <a href="order-cake.php" class="orderbtn" >Pre-Booking</a>
+        </nav>
+        <a href="login.php" class="signup" title="Login / Sign Up">
+  <i class="fa-solid fa-right-to-bracket"></i>
+</a>
+         
+      </div>
+    </header>
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-content">
+          <h1>CremeLayers</h1>
+          <p>Custom Cakes, Cupcakes &amp; Sweet <br />Treats in Karachi</p>
+          <a class="cta-btn" href="order-cake.php">Order Now</a>
+        </div>
+        <img class="hero-img" src="hero.png" alt="CremeLayers Cake" />
+      </section>
+      <!-- About Section -->
+      <section class="about">
+        <div class="about-content">
+          <h2>About CremeLayers</h2>
+          <p>
+      Welcome to CremeLayers! We are a Karachi-based bakery specializing in custom cakes, cupcakes, and sweet treats for every celebration. Whether it’s a wedding, birthday, or just a sweet craving, we handcraft each order with care and creativity.
+       Our cakes are made from the finest ingredients and delivered fresh to your doorstep anywhere in Karachi.
+          </p>
+          <a class="about-btn" href="gallery.php">View Gallery</a>
+        </div>
+        <img
+          class="about-img"
+          src="cremeLayerslogo.png"
+          alt="CremeLayers Cake Display"
+        />
+      </section>
+      <!-- Cakes & Cupcakes Section -->
+      <section class="cakes-cupcakes">
+        <h2>Our Creations</h2>
+        <div class="cakes-cupcakes-list">
+          <div class="cakes-card">
+            <img src="cakeabout.avif" alt="Custom Cakes" />
+            <h3>Cakes</h3>
+            <a class="cakes-view-btn" href="cakes.php">View Cakes</a>
+          </div>
+          <div class="cakes-card">
+            <img src="cupcakesabout.jpg" alt="Cupcakes" />
+            <h3>Cupcakes</h3>
+            <a class="cakes-view-btn" href="cupcakes.php">View Cupcakes</a>
+          </div>
+        </div>
+      </section>
+    
+    </main>
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-main">
+        <div class="footer-logo-contact">
+          <img
+            class="footer-logo"
+            src="cremeLayerslogo.png"
+            alt="CremeLayers Logo"
+          />
+          <div>
+            <span>033 123 4567</span><br />
+            <span>info@cremelayers.com</span>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="contact.html">Contact</a>
+          <a href="" target="_blank">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+
+         <a href="" >
+           <i class="fa-brands fa-instagram icon"></i>
+          </a>
+
+          <a href="" >
+            <i class="fa-brands fa-whatsapp icon"></i>
+          </a>
+        </div>
+        <div class="footer-location">
+       
+          <span>Gulshan e Iqbal,Karachi</span>
+        </div>
+      </div>
+      <div class="footer-credit">
+        © CremeLayers 2025 - All Rights Reserved | Website by Sania Raza
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,192 @@
+/* Order Cake Specific Styles */
+main {
+    margin-top: 150px;
+    padding: 0 20px;
+}
+
+.order_section {
+    max-width: 900px;
+    margin: 0 auto 50px;
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+.order_section h1 {
+    font-family: 'Playfair Display', serif;
+    color: #815743;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.2rem;
+    border-bottom: 2px solid #d6bf9e;
+    padding-bottom: 15px;
+}
+
+.order_section h2 {
+    font-family: 'Playfair Display', serif;
+    color: #815743;
+    margin: 30px 0 15px 0;
+    font-size: 1.5rem;
+}
+
+.order-form {
+    display: grid;
+    gap: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 500;
+    color: #36322f;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 60%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+}
+
+.form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.radio-group, .checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.radio-option, .checkbox-option {
+    display: flex;
+    align-items: center;
+}
+
+.radio-option input, .checkbox-option input {
+    width: auto;
+    margin-right: 8px;
+}
+
+.file-upload {
+    border: 1px dashed #ddd;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+    background: #f9f9f9;
+}
+
+.file-upload input {
+    display: none;
+}
+
+.file-upload label {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #815743;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.file-upload label:hover {
+    background: #6a4535;
+}
+
+.file-name {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.submit-btn {
+    background: #ad875d;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.submit-btn:hover {
+    background: #815743;
+}
+
+.form-note {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 5px;
+    font-style: italic;
+}
+
+.form-error,
+.form-success {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.form-error {
+    background: #ffebee;
+    color: #c62828;
+    border: 1px solid #ef9a9a;
+}
+
+.form-success {
+    background: #e8f5e9;
+    color: #2e7d32;
+    border: 1px solid #a5d6a7;
+}
+
+@media (max-width: 768px) {
+    main {
+        margin-top: 120px;
+    }
+    
+    .order_section {
+        padding: 30px 20px;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    main {
+        margin-top: 100px;
+    }
+    
+    .order_section h1 {
+        font-size: 1.8rem;
+    }
+}
